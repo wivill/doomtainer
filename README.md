@@ -120,7 +120,7 @@ Each OS keeps its own engine settings file: `config/uzdoom-macos.ini`, `config/u
     ```
     `./run-macos.sh` still works and does the same.
 
-    **Renderer:** on macOS, UZDoom defaults to OpenGL (Apple's OpenGL 4.1 implementation running on Metal). The app also ships MoltenVK, so you can switch to Vulkan by setting `vid_preferbackend 1` in the console, or `vid_preferbackend=1` in `config/uzdoom-macos.ini` (`0` = OpenGL), and restarting. A quick `bench` at the start of E1M1 with Project Brutality on an M5 Pro gave OpenGL about 266 fps and Vulkan about 239 fps, but Vulkan used about 30% less CPU and about 500 MB less memory. Both are well above the display refresh rate, so the main difference is efficiency.
+    **Renderer:** `config/uzdoom-macos.ini` selects Vulkan (`vid_preferbackend=1`), through the MoltenVK the app ships. UZDoom's own macOS default is OpenGL (`0`, Apple's OpenGL 4.1 implementation running on Metal), but on macOS 27.3 OpenGL renders this mod set as a black screen (seen with UZDoom 5.0.3 and 5.0.4; plain Doom still renders). Before that, a quick `bench` at the start of E1M1 with Project Brutality on an M5 Pro gave OpenGL about 266 fps and Vulkan about 239 fps, but Vulkan used about 30% less CPU and about 500 MB less memory. Both are well above the display refresh rate, so the main difference is efficiency.
 
 ### Windows (e.g. MSI Claw)
 
