@@ -5,7 +5,7 @@ FROM debian:trixie
 
 ENV DEBIAN_FRONTEND=noninteractive
 
-ARG UZDOOM_VERSION=5.0.3
+ARG UZDOOM_VERSION=5.0.4
 
 # Build toolchain + libraries UZDoom links against. libsndfile/libmpg123 are
 # loaded by ZMusic at runtime for OGG/MP3 music (e.g. the IDKFA soundtrack).
